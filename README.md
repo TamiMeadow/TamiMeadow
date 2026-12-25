@@ -1,16 +1,24 @@
-## Hi there 👋
+# Yo, I'm TamiMeadow
 
-<!--
-**TamiMeadow/TamiMeadow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine learning engineer · Thinking in systems
 
-Here are some ideas to get you started:
+> Good evening, I'm a mobile developer. Currently learning Elixir. Finnish & Ukrainian speaker.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** R, Scala, Go & PostgreSQL, Python & SQL, Python & Flask, Python, Go & Rust, Python
+
+### About me
+
+- 🗣️ Native Indonesian, fluent Thai
+- 📍 Based in Hanoi Vietnam
+- 🔭 Currently building a tool that scratches my own itch
+- 🌱 Learning English and Malay
+
+### Random fact
+
+- ⚡ I learned Git before I learned HTML.
+
+### Currently
+
+- 📚 Learning JavaScript and TypeScript
+- 🧪 Exploring web performance
+- 🔨 Building a small CLI tool
